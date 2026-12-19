@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EAD Campus</string>
+    <string name="school_subtitle">École EAD • RT1 • 2026-2027</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_schedule">Horaires</string>
+    <string name="nav_tasks">Devoirs</string>
+    <string name="nav_library">Cahier</string>
+    <string name="nav_tools">Outils</string>
+    <string name="notif_channel_courses_name">Rappels de cours</string>
+    <string name="notif_channel_courses_desc">Alertes avant le début des cours EAD Campus</string>
+    <string name="notif_channel_tasks_name">Devoirs et évaluations</string>
+    <string name="notif_channel_tasks_desc">Rappels des échéances, interrogations et exposés</string>
+</resources>
